@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://justindurazzo.com/</loc><priority>1.0</priority></url>
   <url><loc>https://justindurazzo.com/about</loc><priority>0.8</priority></url>
+  <url><loc>https://justindurazzo.com/tk-1</loc><priority>0.6</priority></url>
   <url><loc>https://justindurazzo.com/work/hennessy-vsop</loc><priority>0.7</priority></url>
   <url><loc>https://justindurazzo.com/work/under-armour</loc><priority>0.7</priority></url>
   <url><loc>https://justindurazzo.com/work/sing-street</loc><priority>0.7</priority></url>
